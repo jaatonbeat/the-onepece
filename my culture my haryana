@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Traveling in Haryana</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: #fdfdfd;
+      color: #333;
+    }
+    header {
+      background: url('https://upload.wikimedia.org/wikipedia/commons/2/2c/Morni_Hills.jpg') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+      text-shadow: 2px 2px 5px #000;
+    }
+    header p {
+      font-size: 1.2em;
+      text-shadow: 1px 1px 3px #000;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #006400;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 10px;
+    }
+    .place {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 30px;
+      align-items: center;
+    }
+    .place img {
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .place div {
+      flex: 1;
+    }
+    footer {
+      background: #006400;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Traveling in Haryana</h1>
+    <p>Discover Haryanvi culture, heritage, and adventure</p>
+  </header>
+
+  <section>
+    <h2>🌸 About Haryanvi Culture</h2>
+    <p>
+      Haryana is known for its vibrant folk dances, soulful music, and rich traditions. 
+      The state celebrates festivals like Teej and Holi with unmatched enthusiasm. 
+      Hospitality is a core part of Haryanvi culture, where guests are treated like family.
+    </p>
+  </section>
+
+  <section>
+    <h2>🏞️ Tourist Places</h2>
+
+    <div class="place">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Kurukshetra_Brahma_Sarovar.jpg" alt="Kurukshetra">
+      <div>
+        <h3>Kurukshetra</h3>
+        <p>The land of Mahabharata, famous for Brahma Sarovar and Jyotisar. 
+        <strong>Cost:</strong> ₹2000–₹3000 for a 2-day trip.</p>
+      </div>
+    </div>
+
+    <div class="place">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Morni_Hills.jpg" alt="Morni Hills">
+      <div>
+        <h3>Morni Hills</h3>
+        <p>A serene hill station near Panchkula, perfect for trekking and nature lovers. 
+        <strong>Cost:</strong> ₹1500–₹2500 for a weekend trip.</p>
+      </div>
+    </div>
+
+    <div class="place">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Sultanpur_National_Park.jpg" alt="Sultanpur Bird Sanctuary">
+      <div>
+        <h3>Sultanpur Bird Sanctuary</h3>
+        <p>Home to migratory birds, ideal for birdwatching and photography. 
+        <strong>Cost:</strong> ₹1000–₹1500 for a day trip.</p>
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>© 2026 Traveling in Haryana | Designed by Harsh</p>
+  </footer>
+
+</body>
+</html>
+
